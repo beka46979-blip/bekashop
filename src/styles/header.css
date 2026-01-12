@@ -1,0 +1,27 @@
+.header {
+  background: rgb(255, 250, 161);
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav a:hover {
+  color: #4f46e5;
+}

@@ -1,0 +1,39 @@
+.admin {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin h2 {
+  margin-bottom: 20px;
+}
+
+.admin input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.admin button {
+  width: 100%;
+  padding: 12px;
+  background: #22c55e;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.admin ul {
+  margin-top: 20px;
+}
+
+.admin li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
